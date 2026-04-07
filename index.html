@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Budget Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>Budget Tracker</h1>
+
+    <div class="balance-card">
+      <h3>Your Balance</h3>
+      <h2>R<span id="balance">0</span></h2>
+    </div>
+
+    <div class="summary">
+      <div class="income">
+        <h4>Income</h4>
+        <p id="income">R0</p>
+      </div>
+      <div class="expense">
+        <h4>Expenses</h4>
+        <p id="expense">R0</p>
+      </div>
+    </div>
+
+    <div class="form">
+      <input type="text" id="description" placeholder="Description">
+      <input type="number" id="amount" placeholder="Amount (+income, -expense)">
+      <button onclick="addTransaction()">Add Transaction</button>
+    </div>
+
+    <ul id="transactions"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
